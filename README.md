@@ -53,7 +53,7 @@ This repository retains its inherited engineering baseline, policies, tests, and
 
 For routine repository work, use the authenticated GitHub integration. For privileged repository administration, use the configured Gateway Issue Inbox when the exact operation is registered and the target is eligible. A dedicated Gateway tool is not required: the authenticated GitHub integration provides Issue transport, and the protected Gateway workflow performs the privileged action. A missing direct connector action is not a tooling blocker. See [Gateway operation routing](docs/gateway-operation-routing.md).
 
-The canonical public Agent Skills remain discoverable in [.agents/skills/](.agents/skills/) and their [catalog](.agents/skills/README.md).
+The canonical public Agent Skills remain discoverable in [.agents/skills/](.agents/skills/) and their [catalog](.agents/skills/README.md). The inherited [Pending Work recovery contract](docs/architecture/pending-work-recovery.md) documents repository-local recovery semantics.
 
 ## Contributing
 
