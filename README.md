@@ -4,7 +4,7 @@
 
 OreInsightForge is a concept for helping exploration teams review geological, geochemical, geophysical, satellite, sample, and drilling evidence in a more coherent context. The intended direction is to make the basis for prospect assessment easier to inspect, compare, and discuss while keeping interpretation and planning decisions with qualified exploration professionals.
 
-<badge>Discovery-stage concept</badge>
+**Status: Discovery-stage concept.**
 
 ## Current status
 
